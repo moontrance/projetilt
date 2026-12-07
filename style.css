@@ -1,0 +1,78 @@
+/* Same design system as the app: cream paper, ink borders, hard shadows, no blur. */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:wght@500;700&family=Fraunces:ital,wght@1,600&display=swap');
+
+:root {
+  --paper: #F3EADB;
+  --paper-deep: #E7D9C2;
+  --ink: #1B1714;
+  --ink-soft: #5A5048;
+  --tomato: #E5482F;
+  --mustard: #F2B930;
+  --border: 2.5px solid var(--ink);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 17px/1.6 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 64px; height: 64px; border: var(--border); border-radius: 16px; box-shadow: 4px 4px 0 var(--ink); }
+header .name { font-family: 'Anton', sans-serif; font-size: 30px; line-height: 1.42; letter-spacing: .5px; }
+header .tag { font-family: 'Fraunces', serif; font-style: italic; font-weight: 600; color: var(--ink-soft); margin-top: -6px; }
+
+nav { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+nav a {
+  font-family: 'Anton', sans-serif; font-size: 17px; line-height: 1.42; letter-spacing: .5px;
+  color: var(--ink); text-decoration: none;
+  background: var(--paper); border: var(--border); border-radius: 12px;
+  padding: 6px 16px; box-shadow: 3px 3px 0 var(--ink);
+}
+nav a[aria-current='page'] { background: var(--mustard); }
+
+h1 {
+  font-family: 'Anton', sans-serif; font-weight: 400;
+  font-size: 44px; line-height: 1.42; letter-spacing: .5px;
+  margin: 0 0 4px;
+}
+.lede { font-family: 'Fraunces', serif; font-style: italic; font-weight: 600; font-size: 19px; color: var(--ink-soft); margin: 0 0 28px; }
+
+.card {
+  background: #fff; border: var(--border); border-radius: 18px;
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 4px 22px 14px; margin: 0 0 24px;
+}
+.card:nth-of-type(odd) { transform: rotate(-.4deg); }
+.card:nth-of-type(even) { transform: rotate(.4deg); }
+
+h2 {
+  font-family: 'Anton', sans-serif; font-weight: 400;
+  font-size: 24px; line-height: 1.42; letter-spacing: .4px;
+  margin: 16px 0 6px;
+}
+h3 { font-weight: 700; font-size: 17px; margin: 16px 0 2px; }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 20px; }
+a { color: var(--ink); text-decoration-color: var(--tomato); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+strong { font-weight: 700; }
+
+.mail {
+  display: inline-block; margin: 6px 0 10px;
+  font-weight: 700; font-size: 19px;
+  background: var(--mustard); border: var(--border); border-radius: 12px;
+  padding: 6px 14px; box-shadow: 3px 3px 0 var(--ink); text-decoration: none;
+  max-width: 100%; overflow-wrap: anywhere;
+}
+
+footer { color: var(--ink-soft); font-size: 14px; margin-top: 36px; }
+
+@media (max-width: 480px) {
+  h1 { font-size: 36px; }
+  body { font-size: 16px; }
+}
