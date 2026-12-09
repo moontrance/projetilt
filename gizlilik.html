@@ -24,12 +24,12 @@
   </nav>
 
   <h1>GİZLİLİK POLİTİKASI</h1>
-  <p class="lede">Kısaca: hesap yok, videon telefonundan çıkmaz. Sunucumuza yalnızca kimin olduğu belli olmayan kelime sayıları gider; reklamları Google gösterir.</p>
+  <p class="lede">Kısaca: hesap yok, videon telefonundan çıkmaz. Sunucumuza yalnızca kimin olduğu belli olmayan kelime sayıları gider; uygulama kullanımını Google Analytics for Firebase ile ölçüyoruz, reklamları Google gösterir.</p>
 
   <section class="card">
     <h2>KİM SORUMLU</h2>
     <p>Tilt’i bağımsız bir geliştirici yayınlıyor (App Store’da “satıcı” olarak görünen kişi). Bu politika, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında uygulamanın hangi verilere dokunduğunu anlatır.</p>
-    <p>Senin hakkında kişisel veri toplamıyor, saklamıyor ya da satmıyoruz. Sunucumuz yalnızca desteleri dağıtır ve kimliksiz kelime sayılarını tutar (aşağıda).</p>
+    <p>Hesap açtırmıyor, adını ya da iletişim bilgilerini istemiyor, veri satmıyoruz. Sunucumuz yalnızca desteleri dağıtır ve kimliksiz kelime sayılarını tutar; uygulama kullanımını ölçmek için Google Analytics for Firebase kullanıyoruz (aşağıda).</p>
   </section>
 
   <section class="card">
@@ -49,7 +49,15 @@
     <p>Uygulama açılınca güncel deste listesini sunucumuzdan indirir; yeni kelimeler böyle gelir. İnternet yoksa telefondaki destelerle oynanır.</p>
     <p>Her turdan sonra sunucuya yalnızca hangi destede hangi kelimenin çıktığı ve bilindiği, pas geçildiği ya da süre bittiği gönderilir. Bununla zor ya da sıkıcı kelimeleri bulup desteleri düzeltiyoruz. Oyuncu adı, video, cihaz kimliği ya da başka bir tanımlayıcı gönderilmez; sayılar günlük toplamlar olarak saklanır ve kimin oynadığı bilinemez.</p>
     <p>Sunucuya yalnızca bu uygulamanın ulaşabilmesi için Apple’ın App Attest hizmetini kullanıyoruz. Uygulama ilk açılışta telefonda rastgele bir anahtar oluşturur ve Apple bu anahtarın App Store’daki gerçek uygulamaya ait olduğunu onaylar. Sunucu bu anahtarın yalnızca açık kısmını saklar. Anahtar adınla, telefonunla ya da kelime sayılarıyla eşleştirilmez, uygulamayı silince de geçersiz olur.</p>
+    <p>Android’de aynı iş için Google’ın Play Integrity hizmetini kullanıyoruz. Uygulama, Google Play’den gelen gerçek uygulama olduğunu ve cihazın değiştirilmemiş olduğunu gösteren, Google’ın imzaladığı bir sonuç alır. Sunucumuz bu sonucu doğrulaması için Google’a gönderir, okuduktan sonra atar ve hiçbir şey saklamaz. Bu sonuçta adın, hesabın ya da telefon numaran yer almaz. Google bu kontrol sırasında cihazdan veri toplayabilir; ayrıntılar Google’ın gizlilik politikasındadır.</p>
     <p>Sunucu Hetzner Online GmbH’nin Almanya’daki veri merkezinde çalışır. Bağlantı sırasında IP adresin, kötüye kullanımı sınırlamak için birkaç dakika bellekte tutulur, veritabanına yazılmaz. Barındırma firması bağlantıları standart erişim kayıtlarında kısa süre tutabilir; biz bu kayıtları kullanmayız.</p>
+  </section>
+
+  <section class="card">
+    <h2>KULLANIM ÖLÇÜMÜ (GOOGLE ANALYTICS FOR FIREBASE)</h2>
+    <p>Hangi ekranların ve destelerin kullanıldığını, oyunların ne kadar sürdüğünü görüp uygulamayı düzeltmek için Google Analytics for Firebase kullanıyoruz. Gönderilenler: açılan ekran, oyun başladı/bitti, oyuncu ve tur sayısı, tur başladı/bitti, deste adı, turdaki doğru ve pas sayısı, videonun kaydedilip kaydedilmediği, video paylaşma ya da galeriye kaydetme, reklam izlenip deste açıldığı, Reklamsız Tilt satın alındığında ürün adı ve fiyatı (bunu Firebase App Store’dan kendisi okur; ödeme bilgilerin bize ya da Google’a gelmez).</p>
+    <p>Oyuncu adları, kelimeler ve videolar <strong>asla</strong> gönderilmez. Reklam kimliği (IDFA / reklam kimliği) ve cihaz satıcı kimliği toplanmaz, veriler reklam kişiselleştirmesi için kullanılmaz.</p>
+    <p>Firebase her kurulum için rastgele bir uygulama kimliği oluşturur; Google bunun yanında cihaz modeli, işletim sistemi, dil, IP adresinden çıkarılan yaklaşık konum ve oturum süreleri gibi bilgileri toplar. Bu kimlik adınla eşleştirilmez, uygulamayı silince yenisi oluşur. Veriler Google tarafından işlenir ve yurt dışındaki sunuculara aktarılabilir. Ayrıntılar: <a href="https://firebase.google.com/support/privacy?hl=tr">Firebase gizlilik bilgileri</a>.</p>
   </section>
 
   <section class="card">
@@ -75,13 +83,13 @@
     <h2>HAKLARIN VE İLETİŞİM</h2>
     <p>KVKK’nın 11. maddesindeki haklarını (bilgi isteme, düzeltme, silme vb.) kullanmak ya da bu politika hakkında soru sormak için yaz:</p>
     <a class="mail" href="mailto:mahmutemre97@gmail.com">mahmutemre97@gmail.com</a>
-    <p>Elimizde seni tanımlayan bir veri bulunmuyor; reklam verileri için Google’a <a href="https://myadcenter.google.com/">Reklam Merkezim</a> üzerinden de başvurabilirsin.</p>
+    <p>Elimizde adını ya da iletişim bilgini içeren bir veri bulunmuyor; kullanım ve reklam verileri için Google’a <a href="https://myadcenter.google.com/">Reklam Merkezim</a> üzerinden de başvurabilirsin.</p>
   </section>
 
   <section class="card">
     <h2>DEĞİŞİKLİKLER</h2>
     <p>Bu politikayı değiştirirsek güncel hâli bu sayfada yayınlanır ve aşağıdaki tarih güncellenir.</p>
-    <p><strong>Son güncelleme:</strong> 8 Aralık 2026</p>
+    <p><strong>Son güncelleme:</strong> 9 Aralık 2026</p>
   </section>
 
   <footer>© 2026 Tilt · <a href="index.html">Destek</a></footer>
